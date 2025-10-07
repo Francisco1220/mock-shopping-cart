@@ -1,0 +1,36 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+:root {
+    background-color: #F7F7F7;
+}
+
+.quantityContainer {
+    border: 1px solid #BFBFBF;
+    display: flex;
+    font-size: 1.5rem;
+    column-gap: 15px;
+    width: fit-content;
+    padding: 8px 15px 8px 15px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    user-select: none
+}
+
+.incrementIcon,
+.decrementIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.incrementIcon:hover,
+.decrementIcon:hover {
+    cursor: pointer;
+    opacity: 0.6;
+}

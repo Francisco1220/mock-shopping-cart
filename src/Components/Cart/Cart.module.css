@@ -1,0 +1,76 @@
+.container {
+    height: 100vh;
+    grid-column: 1 / end;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cartImage {
+    height: 180px;
+    width: 140px;
+}
+
+.cartItem {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    grid-row: 2 / 3;
+    display: grid;
+    grid-template-columns: auto 2fr 1fr 1fr;
+    column-gap: 20px;
+    height: 200px;
+    margin-top: 15px;
+}
+
+.quantityParent {
+    text-align: center;
+    justify-self: center;
+    align-self: center;
+}
+
+.quantityParent > p:last-child {
+    margin-top: 6px;
+    font-size: 0.9rem;
+}
+
+.quantityParent > p:last-child:hover {
+    cursor: pointer;
+}
+
+.text > p:nth-child(2) {
+    font-size: 1.2rem;
+}
+
+.text > p:nth-child(3) {
+    color: #635C5C;
+}
+ 
+.text {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    margin-top: 30px;
+}
+
+.cartItem > p:last-child {
+    margin-right: 15px;
+    align-self: center;
+    justify-self: end;
+}
+
+.cartTotal {
+    align-self: end;
+    margin-top: 5px;
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+.emptyCart {
+    align-self: center;
+    font-size: 1.2rem;
+    color: #635C5C;
+}

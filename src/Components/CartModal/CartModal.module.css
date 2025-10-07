@@ -1,0 +1,101 @@
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 70vh;
+    width: 50vw;
+    background-color: white;
+}
+
+.modalContent {
+    display: flex;
+    height: 100%;
+    padding: 1em;
+    column-gap: 20px;
+    position: relative;
+}
+
+.modalText {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    text-align: center;
+}
+
+.modalText > p:first-child {
+    font-size: 1rem;
+}
+
+.modalText > p:nth-child(2) {
+    font-size: 2.2rem;
+}
+
+.modalText > p:nth-child(3) {
+    font-size: 1.8rem;
+}
+
+
+.modalContent > img {
+    width: 300px;
+    height: 400px;
+    align-self: center;
+}
+
+.mainContentContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.closeBtn {
+    background-image: url(../../Assets/Icons/Close.svg);
+    background-repeat: no-repeat;
+    width: 30px;
+    height: 30px;
+    background-size: 100%;
+    align-self: flex-end;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+}
+
+.addBtn {
+     width: fit-content;
+     background-color: black;
+     color: white;
+     font-weight: 500;
+     padding: 15px 70px 15px 70px;
+     margin-top: 40px;
+
+}
+
+.addBtn:hover {
+    opacity: 0.8;
+}
+
+.closeBtn:hover,
+.addBtn:hover {
+    cursor: pointer; 
+}
+
+.closeBtn:hover {
+    opacity: 0.6;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}

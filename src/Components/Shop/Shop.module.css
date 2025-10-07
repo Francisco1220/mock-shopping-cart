@@ -1,0 +1,104 @@
+.mainContent {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    row-gap: 50px;
+    column-gap: 90px;
+    margin: 80px 20px 0px 20px;
+}
+
+.card {
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.cardTextContainer > p:first-child {
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+
+.cardTextContainer > p:last-child {
+    color: #635C5C;
+}
+
+.header {
+    background-image: url("../../Assets/Images/HeaderImage.jpg");
+    background-size: cover;
+    background-position: center 58%;
+    height: 30vh;
+}
+
+.header  {
+    color: white;
+    padding-left: 70px;
+    padding-top: 25px;
+    font-weight: 450;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header > p {
+    font-size: 2rem;
+}
+
+.shopCartIcon {
+    background-image: url("../../Assets/Icons/ShoppingBag.svg");
+    background-repeat: no-repeat;
+    margin-right: 85px;
+    width: 50px;
+    height: 50px;
+    background-size: 100%;
+    position: relative;
+    cursor: pointer;
+}
+
+.shopCartIcon > p {
+    position: absolute;
+    bottom: -5px;
+    font-size: 1.1rem;
+    background-color: #FC1E1E;
+    border-radius: 100%;
+    padding: 1px 6px 1px 6px;
+}
+
+
+img {
+    width: 100%;
+    height: 310px;
+}
+
+.noBackground-color {
+    background-color: white;
+}
+
+.loadingText {
+    font-size: 2.2rem;
+    font-style: italic;
+}
+
+.errorText {
+    font-size: 2.2rem;
+    font-style: italic;
+    color: red;
+}
+
+.imgContainer {
+    position: relative;
+}
+
+.addItemDiv {
+    background-image: url("../../Assets/Icons/AddIcon.svg");
+    width: 30px;
+    height: 30px;
+    background-size: 100%;
+    background-color: black;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.cardTextContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
